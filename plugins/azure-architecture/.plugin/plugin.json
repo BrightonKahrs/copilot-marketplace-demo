@@ -1,0 +1,6 @@
+{
+  "name": "azure-architecture",
+  "description": "Sketch and review a sample Azure architecture against Microsoft Learn.",
+  "version": "1.0.0",
+  "mcpServers": "./.mcp.json"
+}

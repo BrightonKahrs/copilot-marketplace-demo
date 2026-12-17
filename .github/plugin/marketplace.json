@@ -1,0 +1,25 @@
+{
+  "name": "copilot-marketplace-demo",
+  "owner": { "name": "Demo Maintainers" },
+  "metadata": { "description": "INT-047: Copilot plugins for architecture, learning, and open-source research.", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "azure-architecture",
+      "source": "./plugins/azure-architecture",
+      "description": "Sketch and review a sample Azure architecture against Microsoft Learn.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "microsoft-learn-guide",
+      "source": "./plugins/microsoft-learn-guide",
+      "description": "Build a focused learning plan from official Microsoft documentation.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "public-repo-explorer",
+      "source": "./plugins/public-repo-explorer",
+      "description": "Explore a public repository with DeepWiki and cross-check Microsoft technology claims with Microsoft Learn.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "microsoft-learn-guide",
+  "description": "Build a focused learning plan from official Microsoft documentation.",
+  "version": "1.0.0",
+  "mcpServers": "./.mcp.json"
+}

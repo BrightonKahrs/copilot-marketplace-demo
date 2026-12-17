@@ -1,0 +1,6 @@
+{
+  "name": "public-repo-explorer",
+  "description": "Explore a public repository with DeepWiki and cross-check Microsoft technology claims with Microsoft Learn.",
+  "version": "1.0.0",
+  "mcpServers": "./.mcp.json"
+}

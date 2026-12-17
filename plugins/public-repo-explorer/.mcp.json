@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "public-repo-deepwiki": {
+      "type": "http",
+      "url": "https://mcp.deepwiki.com/mcp"
+    },
+    "public-repo-learn": {
+      "type": "http",
+      "url": "https://learn.microsoft.com/api/mcp"
+    }
+  }
+}
