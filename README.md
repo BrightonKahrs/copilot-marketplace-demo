@@ -8,18 +8,11 @@ INT-047: A GitHub-hosted demo catalog for GitHub Copilot CLI, with source layout
 | `microsoft-learn-guide` | Microsoft Learn plan | Microsoft Learn | Give me a 30-minute introduction to managed identities with a no-deployment exercise. |
 | `public-repo-explorer` | Public repository tour | DeepWiki, Microsoft Learn | Tour `Azure-Samples/azure-search-openai-demo` and cross-check one Azure AI Search claim against Microsoft Learn. |
 
-## One catalog, two installation paths
+## Marketplace architecture
 
-```mermaid
-flowchart LR
-    S["Public sources<br/>Microsoft Learn docs<br/>Public GitHub repos"] -->|exposed by| M["Remote MCP servers<br/>Microsoft Learn + DeepWiki"]
-    M -->|endpoint references| P["GitHub plugin marketplace<br/>3 plugins: skills + MCP settings"]
-    P -->|direct install| G["GitHub Copilot CLI"]
-    P -->|build one ZIP per plugin| R["Microsoft 365 registry<br/>Upload and assign"]
-    R -->|tenant access| C["Microsoft 365 Copilot<br/>Cowork"]
-```
+![Logical architecture: source systems map to MCP endpoint references, and a shared plugin catalog branches to GitHub Copilot CLI, Microsoft 365 Copilot, and Copilot Cowork.](docs/marketplace-architecture.png)
 
-The arrows show how capabilities reach users, not where prompts travel. After installation, the client calls the remote MCP servers over HTTPS. GitHub distributes instructions and endpoint references; it does not proxy tool calls. A new GitHub revision does not update Cowork automatically. Rebuild and submit the changed package.
+The diagram is a reference design; its source systems and plugin names are illustrative. This demo uses GitHub to host the catalog and the public MCP endpoints listed above. The catalog distributes instructions and endpoint references; it does not proxy tool calls. A new GitHub revision does not update Cowork automatically. Rebuild and submit the changed package.
 
 ## GitHub Copilot CLI
 
