@@ -20,6 +20,12 @@
       "source": "./plugins/public-repo-explorer",
       "description": "Explore a public repository with DeepWiki and cross-check Microsoft technology claims with Microsoft Learn.",
       "version": "1.0.0"
+    },
+    {
+      "name": "library-docs",
+      "source": "./plugins/library-docs",
+      "description": "Look up current open-source library documentation and code examples with Context7.",
+      "version": "1.0.0"
     }
   ]
 }

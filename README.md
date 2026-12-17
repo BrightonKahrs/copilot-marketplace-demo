@@ -7,6 +7,7 @@ INT-047: A GitHub-hosted demo catalog for GitHub Copilot CLI, with source layout
 | `azure-architecture` | Azure architecture sketch, Azure resilience review | Microsoft Learn | Sketch a synthetic Azure Container Apps service with a private database. Show the request and identity flow, then review a zone outage. |
 | `microsoft-learn-guide` | Microsoft Learn plan | Microsoft Learn | Give me a 30-minute introduction to managed identities with a no-deployment exercise. |
 | `public-repo-explorer` | Public repository tour | DeepWiki, Microsoft Learn | Tour `Azure-Samples/azure-search-openai-demo` and cross-check one Azure AI Search claim against Microsoft Learn. |
+| `library-docs` | Library docs lookup | Context7 | Use Context7 to look up how to define a route with path parameters in FastAPI, and show a short code example. |
 
 ## Marketplace architecture
 

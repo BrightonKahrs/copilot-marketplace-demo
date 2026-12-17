@@ -1,0 +1,6 @@
+{
+  "name": "library-docs",
+  "description": "Look up current open-source library documentation and code examples with Context7.",
+  "version": "1.0.0",
+  "mcpServers": "./.mcp.json"
+}
